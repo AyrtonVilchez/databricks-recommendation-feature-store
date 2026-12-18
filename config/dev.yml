@@ -1,0 +1,22 @@
+
+environment: dev
+
+project:
+  name: recommendation_feature_store
+
+databricks:
+  catalog: ml_feature_store
+
+  schemas:
+    bronze: bronze
+    silver: silver
+    gold: gold
+    features: features
+    ml: ml
+    monitoring: monitoring
+
+storage:
+  volume: raw_data
+
+processing:
+  mode: development
