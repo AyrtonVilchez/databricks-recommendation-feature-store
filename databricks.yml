@@ -1,0 +1,20 @@
+
+bundle:
+  name: shopsmart_recommendation_feature_store
+
+workspace:
+  host: https://dbc-2ba37a45-2e78.cloud.databricks.com
+
+variables:
+  catalog:
+    description: Unity Catalog catalog for ShopSmart
+    default: ml_feature_store
+
+  volume:
+    description: Managed volume for raw source files
+    default: raw_data
+
+targets:
+  dev:
+    mode: development
+    default: true

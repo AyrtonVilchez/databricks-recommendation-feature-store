@@ -5,6 +5,9 @@ project:
   name: recommendation_feature_store
 
 databricks:
+  profile: RETAIL_DEV
+  cloud: aws
+  region: us-east-2
   catalog: ml_feature_store
 
   schemas:
@@ -17,6 +20,8 @@ databricks:
 
 storage:
   volume: raw_data
+  volume_path: /Volumes/ml_feature_store/bronze/raw_data
 
 processing:
   mode: development
+  compute: serverless
